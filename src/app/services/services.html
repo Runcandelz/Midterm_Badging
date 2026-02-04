@@ -1,0 +1,29 @@
+<div class="card">
+  <h1>Available Services</h1>
+
+  <input
+    type="text"
+    [formControl]="search"
+    placeholder="Search by title or description..."
+    class="search"
+  />
+
+  <div *ngIf="filteredPosts$ | async as posts">
+    <p *ngIf="posts.length === 0">No services available or no results found.</p>
+
+    <div class="service-grid">
+      <div *ngFor="let post of posts" class="service-card">
+        <div class="card-header">
+          <div class="card-id">#{{ post.id }}</div>
+          <div class="card-icon">📝</div>
+        </div>
+        <h3>{{ post.title | titleCaseWords }}</h3>
+        <p>{{ post.body | slice:0:100 }}...</p>
+        <div class="card-footer">
+          <span class="badge">Open</span>
+          <span class="badge blue">High Priority</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

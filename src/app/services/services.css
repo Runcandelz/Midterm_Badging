@@ -1,0 +1,112 @@
+/* =========================
+   SEARCH INPUT
+========================= */
+.search {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #C9A227;
+  margin: 22px 0;
+  font-size: 15px;
+  background: #000;
+  color: #FFD700;
+  font-weight: 600;
+}
+
+.search::placeholder {
+  color: #9C7C19;
+}
+
+/* =========================
+   SERVICE GRID
+========================= */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+/* =========================
+   SERVICE CARD
+========================= */
+.service-card {
+  background: linear-gradient(180deg, #0b0b0b, #161616);
+  border-radius: 18px;
+  padding: 20px;
+  border-left: 6px solid #C9A227;
+  box-shadow:
+    0 10px 26px rgba(0,0,0,0.9),
+    inset 0 0 0 1px rgba(255,215,0,0.15);
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 28px rgba(255,215,0,0.4);
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.card-id {
+  font-size: 13px;
+  font-weight: 700;
+  color: #D4B24C;
+  letter-spacing: 0.5px;
+}
+
+.card-icon {
+  font-size: 20px;
+  color: #FFD700;
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+.service-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 800;
+  color: #FFD700;
+}
+
+.service-card p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #E6C75A;
+}
+
+/* =========================
+   CARD FOOTER / BADGES
+========================= */
+.card-footer {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+/* BADGES */
+.badge {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #FFD700, #9C7C19);
+  color: #000;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.badge.blue {
+  background: linear-gradient(135deg, #E6C75A, #C9A227);
+  color: #000;
+}

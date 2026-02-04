@@ -1,0 +1,16 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Welcome to Community Help Desk</h1>
+    <p>Your hub for announcements, service updates, and community support.</p>
+  </div>
+</section>
+
+<section class="card latest-updates">
+  <h2>Latest Updates</h2>
+  <ul class="post-list">
+    <li *ngFor="let post of latestPosts$ | async">
+      <h3>{{ post.title | titleCaseWords }}</h3>
+      <p>{{ post.body | slice:0:120 }}...</p>
+    </li>
+  </ul>
+</section>
